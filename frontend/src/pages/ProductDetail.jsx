@@ -174,7 +174,7 @@ export default function ProductDetail() {
               <div className="product-info-weight">
                 Weight / Size: {product.weight}
               </div>
-              <p className="product-info-desc">{product.description}</p>
+              <p className="product-info-desc" style={{ whiteSpace: "pre-line" }}>{product.description}</p>
 
               {product.benefits?.length > 0 && (
                 <>
@@ -279,7 +279,8 @@ export default function ProductDetail() {
                   style={{
                     fontSize: "0.9rem",
                     color: "var(--text-medium)",
-                    lineHeight: "1.8",
+                    lineHeight: "1.85",
+                    whiteSpace: "pre-line",
                   }}
                 >
                   {activeTab === "description" && product.description}

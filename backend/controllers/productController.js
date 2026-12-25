@@ -10,7 +10,10 @@ const getProducts = asyncHandler(async (req, res) => {
 
   if (category) query.category = category;
   if (featured === 'true') query.isFeatured = true;
-  if (search) query.name = { $regex: search, $options: 'i' };
+  if (search) {
+    const regex = { $regex: search, $options: 'i' };
+    query.$or = [{ name: regex }, { description: regex }, { ingredients: regex }];
+  }
 
   let sortObj = { createdAt: -1 };
   if (sort === 'price-asc') sortObj = { price: 1 };
