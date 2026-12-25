@@ -27,25 +27,25 @@ const categories = [
     name: 'Dry Fruits & Nuts (خشک میوہ جات)',
     slug: 'dry-fruits',
     description: 'Fresh premium dry fruits, nuts & seeds | تازہ اور معیاری خشک میوہ جات',
-    image: '/uploads/product-ispaghol.jpg',
+    image: '/uploads/product-ajwa-dates.jpg',
   },
   {
     name: 'Herbal Teas & Kahwa (ہربل چائے اور قہوہ)',
     slug: 'herbal-teas',
     description: 'Soothing floral teas & traditional Pakistani kahwas | قدرتی پھولوں کی چائے اور قہوہ',
-    image: '/uploads/product-ashwagandha.jpg',
+    image: '/uploads/product-olive-oil.jpg',
   },
   {
     name: 'Natural Resins & Remedies (قدرتی رال اور علاج)',
     slug: 'natural-remedies',
     description: 'Shilajit, natural gums, vinegar & pink salt | سلاجیت، گوند، سرکہ اور گلابی نمک',
-    image: '/uploads/product-kalonji-oil.jpg',
+    image: '/uploads/product-castor-oil.jpg',
   },
   {
     name: 'Skincare, Hair & Wellness (جلد اور بالوں کی دیکھ بھال)',
     slug: 'skin-hair-care',
     description: 'Rose water, Multani Mitti, henna & pure saffron | عرقِ گلاب، ملتانی مٹی، مہندی اور زعفران',
-    image: '/uploads/cat-essential-oils.jpg',
+    image: '/uploads/product-almond-oil.jpg',
   },
 ];
 
@@ -92,7 +92,7 @@ const products = [
     description:
       'English: Pure cold-pressed sweet almond oil rich in Vitamin E. Great for brain nourishment, glowing skin, baby massage, and soft healthy hair.\n\nاردو: خالص دیسی بادام کا تیل جو وٹامن ای سے بھرپور ہے۔ دماغی طاقت، چہرے کی چمک، بچوں کی مالش اور نرم بالوں کے لیے بہترین۔',
     price: 680, stock: 35, badge: 'Best Seller', weight: '100ml', isFeatured: true, rating: 4.8, numReviews: 32,
-    images: ['/uploads/cat-essential-oils.jpg'],
+    images: ['/uploads/product-almond-oil.jpg'],
     benefits: [
       'Supports memory & vitality | حافظے اور جسمانی توانائی میں معاون',
       'Deeply moisturizes dry skin | خشک جلد کو نرم اور چمکدار بناتا ہے',
@@ -108,7 +108,7 @@ const products = [
     description:
       'English: Thick cold-pressed castor oil widely used for stronger hair roots, thicker eyebrows and eyelashes, and soothing dry skin or tired joints.\n\nاردو: خالص ارنڈی کا تیل جو بالوں کی جڑوں، بھنوؤں، پلکوں اور خشک جلد کی دیکھ بھال کے لیے نہایت مفید ہے۔',
     price: 390, stock: 45, badge: '', weight: '100ml', isFeatured: false, rating: 4.7, numReviews: 21,
-    images: ['/uploads/cat-essential-oils.jpg'],
+    images: ['/uploads/product-castor-oil.jpg'],
     benefits: [
       'Helps thicken hair, brows & lashes | بالوں، بھنوؤں اور پلکوں کو گھنا کرنے میں مددگار',
       'Locks moisture into dry skin | خشک جلد اور ایڑھیوں کو نرم رکھتا ہے',
@@ -124,7 +124,7 @@ const products = [
     description:
       'English: First cold-pressed extra virgin olive oil for heart-friendly salads, Sunnah daily wellness, soft skin, and strong shiny hair.\n\nاردو: پہلی پریس کا خالص زیتون کا تیل۔ دل کی صحت، روزمرہ غذا، جلد کی نرمی اور بالوں کی چمک کے لیے بہترین۔',
     price: 1250, stock: 30, badge: 'New', weight: '250ml', isFeatured: true, rating: 4.9, numReviews: 28,
-    images: ['/uploads/cat-essential-oils.jpg'],
+    images: ['/uploads/product-olive-oil.jpg'],
     benefits: [
       'Heart-friendly healthy fats | دل کی صحت کے لیے مفید قدرتی چکنائی',
       'Ideal for salads & light drizzling | سلاد اور ہلکے کھانوں کے لیے بہترین',
@@ -140,7 +140,7 @@ const products = [
     description:
       'English: Pure unrefined coconut oil with a natural aroma. Perfect for deep hair conditioning, skin hydration, cooking, and oil pulling.\n\nاردو: خالص دیسی ناریل کا تیل۔ بالوں کو نرم اور مضبوط بنانے، جلد کی خشکی دور کرنے اور کھانے میں استعمال کے لیے مفید۔',
     price: 550, stock: 42, badge: '', weight: '200ml', isFeatured: false, rating: 4.8, numReviews: 25,
-    images: ['/uploads/cat-essential-oils.jpg'],
+    images: ['/uploads/product-coconut-oil.jpg'],
     benefits: [
       'Deeply conditions dry hair | خشک اور کمزور بالوں میں جان ڈالتا ہے',
       'Natural body moisturizer | جلد کے لیے بہترین قدرتی موئسچرائزر',
@@ -156,7 +156,7 @@ const products = [
     description:
       'English: Traditional herbal Amla oil infused with natural gooseberry goodness to strengthen roots, add shine, and keep hair dark and healthy.\n\nاردو: روایتی خالص آملہ تیل جو بالوں کی جڑوں کو مضبوط بناتا ہے، خشکی کم کرتا ہے اور قدرتی چمک دیتا ہے۔',
     price: 420, stock: 38, badge: '', weight: '200ml', isFeatured: false, rating: 4.7, numReviews: 17,
-    images: ['/uploads/product-kalonji-oil.jpg'],
+    images: ['/uploads/product-amla-oil.jpg'],
     benefits: [
       'Strengthens weak hair roots | کمزور بالوں کی جڑوں کو مضبوط کرتا ہے',
       'Helps reduce premature greying look | بالوں کی قدرتی رنگت اور چمک برقرار رکھتا ہے',
@@ -172,7 +172,7 @@ const products = [
     description:
       'English: Fresh cold-pressed desi mustard oil (Kachi Ghani) with rich natural sharpness. Ideal for traditional cooking, pickles, body massage, and strong hair.\n\nاردو: خالص کچی گھانی کا دیسی سرسوں کا تیل۔ کھانوں، اچار، جسم کی مالش اور مضبوط بالوں کے لیے بہترین۔',
     price: 480, stock: 55, badge: '', weight: '500ml', isFeatured: false, rating: 4.8, numReviews: 23,
-    images: ['/uploads/cat-essential-oils.jpg'],
+    images: ['/uploads/product-sesame-oil.jpg'],
     benefits: [
       'Fresh Kachi Ghani purity | تازہ کچی گھانی کا خالص تیل',
       'Promotes warmth in winter massage | سردیوں میں مالش کے لیے بہترین',
@@ -188,7 +188,7 @@ const products = [
     description:
       'English: Pure golden sesame oil valued in traditional Tibb for warm joint massage, winter skin care, and ear/head relaxation.\n\nاردو: خالص تلوں کا تیل جو روایتی طب میں جوڑوں کی مالش، سردیوں کی خشکی اور دماغی سکون کے لیے مشہور ہے۔',
     price: 450, stock: 34, badge: '', weight: '100ml', isFeatured: false, rating: 4.6, numReviews: 14,
-    images: ['/uploads/cat-essential-oils.jpg'],
+    images: ['/uploads/product-sesame-oil.jpg'],
     benefits: [
       'Comforting for warm joint massage | جوڑوں اور پٹھوں کی گرمائش والی مالش کے لیے مفید',
       'Deep winter skin nourishment | سردیوں میں جلد کی خشکی دور کرتا ہے',
@@ -578,7 +578,7 @@ const products = [
     description:
       'English: Soft, naturally sweet Ajwa dates sourced from Madinah. Packed with fiber, potassium, and minerals—ideal for Sunnah mornings and Ramzan.\n\nاردو: مدینہ منورہ کی نرم، میٹھی اور خالص عجوہ کھجور۔ فائبر اور منرلز سے بھرپور، صبح کی سنت اور رمضان کے لیے بہترین۔',
     price: 1850, stock: 25, badge: 'Best Seller', weight: '500g', isFeatured: true, rating: 5.0, numReviews: 39,
-    images: ['/uploads/product-honey.jpg'],
+    images: ['/uploads/product-ajwa-dates.jpg'],
     benefits: [
       'Authentic Madinah quality | مدینہ منورہ کا معیاری انتخاب',
       'Natural energy & mineral boost | فوری قدرتی توانائی اور منرلز',
@@ -660,7 +660,7 @@ const products = [
     description:
       'English: Soft sun-dried organic figs naturally rich in fiber, calcium, and iron. Great for digestion, winter energy, and soaked milk drinks.\n\nاردو: نرم اور دھوپ میں خشک کی گئی خالص انجیر۔ فائبر، کیلشیم اور آئرن سے بھرپور، قبض، کمزوری اور ہاضمے کے لیے مفید۔',
     price: 1150, stock: 24, badge: 'New', weight: '250g', isFeatured: false, rating: 4.8, numReviews: 18,
-    images: ['/uploads/product-honey.jpg'],
+    images: ['/uploads/product-ajwa-dates.jpg'],
     benefits: [
       'High fiber for gut comfort | فائبر کی بدولت ہاضمے اور قبض میں مفید',
       'Naturally rich in iron & calcium | قدرتی آئرن اور کیلشیم کا ذریعہ',
@@ -676,7 +676,7 @@ const products = [
     description:
       'English: Plump naturally sweet green raisins perfect for quick energy, iron intake, soaked morning drinks, kheer, and pulao.\n\nاردو: تازہ اور میٹھی سبز کشمش۔ فوری توانائی، خون کی کمی میں غذائی معاونت، کھیر اور پلاؤ کے لیے بہترین۔',
     price: 420, stock: 45, badge: '', weight: '250g', isFeatured: false, rating: 4.7, numReviews: 16,
-    images: ['/uploads/product-honey.jpg'],
+    images: ['/uploads/product-ajwa-dates.jpg'],
     benefits: [
       'Quick natural energy snack | فوری قدرتی توانائی کا ذریعہ',
       'Source of natural iron & fiber | قدرتی آئرن اور فائبر سے بھرپور',
