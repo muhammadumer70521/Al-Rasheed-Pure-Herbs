@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
-
 /* ===== CSS VARIABLES ===== */
 :root {
   --primary: #2d6a4f;
@@ -33,7 +31,7 @@
 html { scroll-behavior: smooth; }
 
 body {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Inter', 'Noto Sans Arabic', sans-serif;
   background-color: var(--beige);
   color: var(--text-dark);
   line-height: 1.6;
@@ -47,7 +45,7 @@ button { cursor: pointer; font-family: inherit; border: none; outline: none; }
 input, textarea, select { font-family: inherit; outline: none; border: none; }
 
 /* ===== TYPOGRAPHY ===== */
-h1, h2, h3, h4 { font-family: 'Playfair Display', serif; line-height: 1.2; }
+h1, h2, h3, h4 { font-family: 'Poppins', 'Noto Sans Arabic', sans-serif; line-height: 1.3; }
 h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
 h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); }
 h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); }
@@ -165,7 +163,7 @@ h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); }
   min-width: 140px;
 }
 .nav-logo-title {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Poppins', 'Noto Sans Arabic', sans-serif;
   font-size: 1rem;
   font-weight: 700;
   color: var(--primary-dark);
@@ -401,7 +399,7 @@ h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); }
 }
 .hero-stat { color: var(--white); }
 .hero-stat-number {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Poppins', 'Noto Sans Arabic', sans-serif;
   font-size: 2rem;
   font-weight: 700;
   color: #a8e6cf;
@@ -470,7 +468,7 @@ h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); }
 }
 .category-card-name {
   color: var(--white);
-  font-family: 'Playfair Display', serif;
+  font-family: 'Poppins', 'Noto Sans Arabic', sans-serif;
   font-size: 1.15rem;
   font-weight: 700;
   margin-bottom: 0.3rem;
@@ -608,12 +606,12 @@ h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); }
   gap: 0.5rem;
 }
 .product-price {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Poppins', 'Noto Sans Arabic', sans-serif;
   font-size: 1.2rem;
   font-weight: 700;
   color: var(--primary-dark);
 }
-.product-price span { font-size: 0.85rem; font-weight: 500; color: var(--text-light); font-family: 'Inter', sans-serif; }
+.product-price span { font-size: 0.85rem; font-weight: 500; color: var(--text-light); font-family: 'Inter', 'Noto Sans Arabic', sans-serif; }
 .add-to-cart-btn {
   display: flex;
   align-items: center;
@@ -803,7 +801,7 @@ h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); }
 .testimonial-quote {
   font-size: 3rem;
   color: var(--primary-xlight);
-  font-family: 'Playfair Display', serif;
+  font-family: 'Poppins', 'Noto Sans Arabic', sans-serif;
   line-height: 1;
   margin-bottom: 0.5rem;
 }
@@ -873,7 +871,7 @@ h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); }
   padding-bottom: 3rem;
   border-bottom: 1px solid rgba(255,255,255,0.1);
 }
-.footer-logo-title { font-family: 'Playfair Display', serif; font-size: 1.4rem; color: var(--white); margin-bottom: 0.25rem; }
+.footer-logo-title { font-family: 'Poppins', 'Noto Sans Arabic', sans-serif; font-size: 1.4rem; color: var(--white); margin-bottom: 0.25rem; }
 .footer-logo-sub { font-size: 0.7rem; letter-spacing: 0.2em; color: rgba(255,255,255,0.6); text-transform: uppercase; }
 .footer-desc { font-size: 0.875rem; color: rgba(255,255,255,0.65); line-height: 1.8; margin-top: 1rem; }
 .footer-heading { font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: rgba(255,255,255,0.9); margin-bottom: 1.25rem; }
@@ -1002,7 +1000,7 @@ h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); }
 .product-info-name { font-size: 2rem; color: var(--primary-dark); margin-bottom: 0.5rem; }
 .product-info-rating { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; }
 .product-info-price {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Poppins', 'Noto Sans Arabic', sans-serif;
   font-size: 2.2rem;
   font-weight: 700;
   color: var(--primary);
@@ -1169,7 +1167,7 @@ h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); }
   font-size: 1.4rem;
   flex-shrink: 0;
 }
-.stat-value { font-size: 1.6rem; font-weight: 700; color: var(--text-dark); font-family: 'Playfair Display', serif; }
+.stat-value { font-size: 1.6rem; font-weight: 700; color: var(--text-dark); font-family: 'Poppins', 'Noto Sans Arabic', sans-serif; }
 .stat-label { font-size: 0.8rem; color: var(--text-light); }
 .data-table { background: var(--white); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); overflow: hidden; }
 .data-table table { width: 100%; border-collapse: collapse; }
