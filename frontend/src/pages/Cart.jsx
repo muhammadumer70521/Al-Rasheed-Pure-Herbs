@@ -139,7 +139,7 @@ export default function Cart() {
                 <div style={{ textAlign: "right" }}>
                   <div
                     style={{
-                      fontFamily: "Playfair Display, serif",
+                      fontFamily: "'Poppins', 'Noto Sans Arabic', sans-serif",
                       fontSize: "1.2rem",
                       fontWeight: 700,
                       color: "var(--primary)",
