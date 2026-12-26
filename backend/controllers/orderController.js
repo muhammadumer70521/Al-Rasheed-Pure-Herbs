@@ -3,21 +3,21 @@ const Order = require('../models/Order');
 
 // @desc    Create order
 // @route   POST /api/orders
-// @access  Public (guest + logged-in)
+// @access  Private
 const createOrder = asyncHandler(async (req, res) => {
-  const { items, shippingAddress, paymentMethod, guestInfo, note, itemsPrice, shippingPrice, totalPrice } = req.body;
+  const { items, shippingAddress, paymentMethod, note, itemsPrice, shippingPrice, totalPrice } = req.body;
   if (!items || items.length === 0) {
     res.status(400);
     throw new Error('No order items');
   }
   const order = await Order.create({
-    user: req.user ? req.user._id : null,
-    guestInfo: req.user ? null : guestInfo,
+    user: req.user._id,
+    guestInfo: null,
     items,
     shippingAddress,
     paymentMethod: paymentMethod || 'COD',
     itemsPrice,
-    shippingPrice: shippingPrice || 200,
+    shippingPrice: shippingPrice ?? 200,
     totalPrice,
     note,
   });
@@ -37,12 +37,16 @@ const getMyOrders = asyncHandler(async (req, res) => {
 // @access  Private
 const getOrderById = asyncHandler(async (req, res) => {
   const order = await Order.findById(req.params.id).populate('user', 'name email');
-  if (order) {
-    res.json(order);
-  } else {
+  if (!order) {
     res.status(404);
     throw new Error('Order not found');
   }
+  const isOwner = order.user && order.user._id.toString() === req.user._id.toString();
+  if (!isOwner && req.user.role !== 'admin') {
+    res.status(403);
+    throw new Error('Not authorized to view this order');
+  }
+  res.json(order);
 });
 
 // @desc    Get all orders (admin)

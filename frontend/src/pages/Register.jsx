@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import toast from 'react-hot-toast';
 import { GiHerbsBundle } from 'react-icons/gi';
@@ -7,6 +7,8 @@ import { GiHerbsBundle } from 'react-icons/gi';
 export default function Register() {
   const { register } = useAuth();
   const navigate = useNavigate();
+  const [searchParams] = useSearchParams();
+  const redirect = searchParams.get('redirect') || '';
   const [form, setForm] = useState({ name:'', email:'', phone:'', password:'', confirm:'' });
   const [loading, setLoading] = useState(false);
 
@@ -18,7 +20,7 @@ export default function Register() {
     try {
       const user = await register(form.name, form.email, form.password, form.phone);
       toast.success(`Welcome to Al Rasheed Herbs, ${user.name}! 🌿`);
-      navigate('/');
+      navigate(redirect || '/');
     } catch (err) {
       toast.error(err.response?.data?.message || 'Registration failed. Try again.');
     } finally { setLoading(false); }
@@ -45,7 +47,7 @@ export default function Register() {
         </form>
         <div className="form-divider">or</div>
         <p style={{ textAlign:'center', fontSize:'0.875rem', color:'var(--text-medium)' }}>
-          Already have an account? <Link to="/login" className="form-link">Sign in</Link>
+          Already have an account? <Link to={redirect ? `/login?redirect=${encodeURIComponent(redirect)}` : '/login'} className="form-link">Sign in</Link>
         </p>
       </div>
     </div>

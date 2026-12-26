@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { FiFilter, FiX } from 'react-icons/fi';
+import { FiSearch, FiX } from 'react-icons/fi';
 import axios from '../api/axiosInstance';
 import ProductCard from '../components/ProductCard';
 
@@ -15,6 +15,11 @@ export default function Shop() {
   const selectedCategory = searchParams.get('category') || '';
   const searchQuery = searchParams.get('search') || '';
   const sortBy = searchParams.get('sort') || '';
+  const [searchInput, setSearchInput] = useState(searchQuery);
+
+  useEffect(() => {
+    setSearchInput(searchQuery);
+  }, [searchQuery]);
 
   useEffect(() => {
     document.title = 'Shop — Al Rasheed Pure Herbs';
@@ -102,6 +107,42 @@ export default function Shop() {
 
           {/* Products */}
           <div>
+            <form
+              onSubmit={(e) => {
+                e.preventDefault();
+                setFilter('search', searchInput.trim());
+              }}
+              style={{ display: 'flex', gap: '0.6rem', marginBottom: '1.25rem' }}
+            >
+              <div style={{ flex: 1, display: 'flex', alignItems: 'center', gap: '0.6rem', background: 'var(--white)', border: '1px solid var(--border)', borderRadius: 'var(--radius-sm)', padding: '0 0.9rem' }}>
+                <FiSearch size={17} color="var(--text-light)" />
+                <input
+                  type="text"
+                  value={searchInput}
+                  onChange={(e) => setSearchInput(e.target.value)}
+                  placeholder="Search herbs, oils, honey, Urdu or English..."
+                  style={{ width: '100%', padding: '0.7rem 0', fontSize: '0.92rem', background: 'transparent' }}
+                  id="shop-search-input"
+                />
+                {searchInput && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setSearchInput('');
+                      setFilter('search', '');
+                    }}
+                    style={{ background: 'transparent', color: 'var(--text-light)' }}
+                    aria-label="Clear search"
+                  >
+                    <FiX size={16} />
+                  </button>
+                )}
+              </div>
+              <button type="submit" className="btn btn-primary" id="shop-search-btn">
+                Search
+              </button>
+            </form>
+
             <div className="shop-toolbar">
               <span className="results-count">
                 {loading ? 'Loading...' : `Showing ${products.length} of ${total} products`}

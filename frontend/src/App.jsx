@@ -5,10 +5,12 @@ import Footer from './components/Footer';
 import CartSidebar from './components/CartSidebar';
 import Home from './pages/Home';
 import Shop from './pages/Shop';
+import Categories from './pages/Categories';
 import ProductDetail from './pages/ProductDetail';
 import Cart from './pages/Cart';
 import Checkout from './pages/Checkout';
 import OrderSuccess from './pages/OrderSuccess';
+import MyOrders from './pages/MyOrders';
 import Login from './pages/Login';
 import Register from './pages/Register';
 import About from './pages/About';
@@ -38,10 +40,13 @@ export default function App() {
         {/* Public Routes */}
         <Route path="/" element={<PublicLayout><Home /></PublicLayout>} />
         <Route path="/shop" element={<PublicLayout><Shop /></PublicLayout>} />
+        <Route path="/categories" element={<PublicLayout><Categories /></PublicLayout>} />
         <Route path="/product/:id" element={<PublicLayout><ProductDetail /></PublicLayout>} />
         <Route path="/cart" element={<PublicLayout><Cart /></PublicLayout>} />
         <Route path="/checkout" element={<PublicLayout><Checkout /></PublicLayout>} />
         <Route path="/order-success/:id" element={<PublicLayout><OrderSuccess /></PublicLayout>} />
+        <Route path="/my-orders" element={<PublicLayout><MyOrders /></PublicLayout>} />
+        <Route path="/profile" element={<PublicLayout><MyOrders /></PublicLayout>} />
         <Route path="/about" element={<PublicLayout><About /></PublicLayout>} />
         <Route path="/contact" element={<PublicLayout><Contact /></PublicLayout>} />
 

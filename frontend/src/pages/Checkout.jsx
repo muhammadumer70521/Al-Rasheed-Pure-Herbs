@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { FiTruck } from "react-icons/fi";
 import { useCart } from "../context/CartContext";
@@ -25,6 +25,15 @@ export default function Checkout() {
     guestEmail: "",
   });
   const [loading, setLoading] = useState(false);
+
+  useEffect(() => {
+    if (!user) {
+      toast.error("Please login first to place an order.");
+      navigate("/login?redirect=/checkout", { replace: true });
+    }
+  }, [user, navigate]);
+
+  if (!user) return null;
 
   const handleChange = (e) =>
     setForm((f) => ({ ...f, [e.target.name]: e.target.value }));
